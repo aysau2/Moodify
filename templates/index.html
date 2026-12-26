@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d0c14">
+  <title>Moodify · Discover music for your mood</title>
+  <link rel="icon" href="/static/logo.svg">
+  <link rel="preload" href="/static/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <!-- Small reusable outline icons keep the interface independent of icon libraries. -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m16 8-2.5 5.5L8 16l2.5-5.5Z"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M20.8 5.8a5.6 5.6 0 0 0-8-.1L12 6.5l-.8-.8a5.6 5.6 0 0 0-8 .1C-.2 9.4 2.8 14 5 16l7 6 7-6c2.2-2 5.2-6.6 1.8-10.2Z"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2.1 7M2 5v6h6m4-4v5l3 2"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="sparkles" viewBox="0 0 24 24"><path d="M10 3c.9 6.7 2.3 8.1 9 9-6.7.9-8.1 2.3-9 9-.9-6.7-2.3-8.1-9-9 6.7-.9 8.1-2.3 9-9ZM19 1v6m-3-3h6m-2 12v4m-2-2h4"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4.8A1 1 0 0 1 7.5 4L20 11.2a1 1 0 0 1 0 1.6L7.5 20a1 1 0 0 1-1.5-.8Z"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="music" viewBox="0 0 24 24"><path d="M9 17V5l12-2v12M9 9l12-2"/><ellipse cx="6" cy="18" rx="3" ry="2.6"/><ellipse cx="18" cy="16" rx="3" ry="2.6"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M3 12h18"/></symbol>
+    <symbol id="shuffle-icon" viewBox="0 0 24 24"><path d="M3 6h2c6 0 8 12 14 12h2m-3-3 3 3-3 3M3 18h2c1.7 0 3-1.1 4.4-2.8M14.6 8.8C16 7 17.3 6 19 6h2m-3-3 3 3-3 3"/></symbol>
+    <filter id="edge"><feComponentTransfer><feFuncA type="linear" slope="2" intercept="-1"/></feComponentTransfer></filter>
+    <symbol id="tick" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6" stroke-width="3"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12m0-12L6 18"/></symbol>
+  </svg>
+  {% macro icon(name) -%}
+    <svg class="icon" aria-hidden="true"><use href="#{{ name }}"/></svg>
+  {%- endmacro %}
+
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#discover"><img src="/static/logo.svg" alt="">Moodify</a>
+      <nav aria-label="Main">
+        <a href="#discover" aria-current="page">{{ icon("compass") }}Discover</a>
+        <a href="#favourites">{{ icon("heart") }}Favourites</a>
+        <a href="#history">{{ icon("clock") }}History</a>
+      </nav>
+      <label class="search">{{ icon("search") }}
+        <input type="search" id="query" maxlength="80" placeholder="Search songs, artists..." aria-label="Search songs and artists">
+        <kbd>/</kbd>
+      </label>
+    </div>
+  </header>
+  <main class="wrap">
+    <div id="discover">
+      <section class="banner" aria-label="Song of the day">
+        <div class="eyebrow">{{ icon("sparkles") }}Song of the day</div>
+        <h1>{{ daily.title }}</h1>
+        <p>{{ daily.artist }}</p>
+        <div class="actions">
+          <a class="listen" href="{{ daily.link }}" target="_blank" rel="noopener noreferrer"
+             aria-label="Listen to {{ daily.title }} on {{ 'Spotify' if 'spotify.com' in daily.link else 'YouTube' }} in a new tab">{{ icon("play") }}Listen now</a>
+          <button class="save" data-id="{{ daily.id }}" aria-label="Save {{ daily.title }} to favourites">{{ icon("heart") }}</button>
+        </div>
+      </section>
+      <section class="picker" aria-labelledby="question">
+        <h2 id="question">How are you feeling?</h2>
+        <div class="moods">
+          {% for mood in moods %}
+          <button class="mood" data-mood="{{ mood }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">
+            <span class="art" aria-hidden="true"></span>{{ mood }}
+            <span class="check">{{ icon("tick") }}</span>
+          </button>
+          {% endfor %}
+        </div>
+      </section>
+    </div>
+    <section id="results" aria-labelledby="heading">
+      <div class="result-bar">
+        <h2 id="heading">Recommended for you</h2>
+        <div id="filters">
+          <label class="filter">{{ icon("music") }}<span>All genres</span>
+            <select aria-label="Genre" id="genre">
+              <option value="Any">All genres</option>
+              {% for genre in genres %}<option>{{ genre }}</option>{% endfor %}
+            </select>{{ icon("down") }}
+          </label>
+          <label class="filter">{{ icon("globe") }}<span>Any language</span>
+            <select aria-label="Language" id="language">
+              <option value="Any">Any language</option>
+              {% for language in languages %}<option>{{ language }}</option>{% endfor %}
+            </select>{{ icon("down") }}
+          </label>
+          <button id="shuffle" aria-label="Shuffle recommendations">{{ icon("shuffle-icon") }}<span>Shuffle</span></button>
+        </div>
+        <button class="secondary" id="clear" hidden>Clear history</button>
+        <button class="secondary" id="exit-search" hidden>{{ icon("close") }}Close search</button>
+      </div>
+      <p class="sr-only" id="status" role="status"></p>
+      <div id="content"></div>
+    </section>
+    <noscript>Please enable JavaScript to browse recommendations and save songs.</noscript>
+  </main>
+
+  <template id="song-template">
+    <article class="song">
+      <a target="_blank" rel="noopener noreferrer">
+        <div class="cover"><img alt=""><span class="launch">{{ icon("play") }}</span></div>
+        <h3></h3><p></p>
+      </a>
+      <button class="save">{{ icon("heart") }}</button>
+      <span class="tag"></span>
+    </article>
+  </template>
+  <dialog id="confirmation">
+    <h2>Clear mood history?</h2>
+    <p>This removes all past recommendations from this browser. Your favourites will stay saved.</p>
+    <form method="dialog">
+      <button class="secondary" value="cancel">Cancel</button>
+      <button class="listen" value="clear">Clear history</button>
+    </form>
+  </dialog>
+  <div id="notice" role="status" hidden></div>
+  <script id="catalogue" type="application/json">{{ songs | tojson }}</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+.venv/
+.tools/
+__pycache__/
+*.py[cod]
+instance/
+.env
+Moodify.zip

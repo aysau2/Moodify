@@ -1,0 +1,1009 @@
+[
+  {
+    "id": 1,
+    "title": "Space Song",
+    "artist": "Beach House",
+    "genre": "Indie",
+    "language": "English",
+    "moods": [
+      "Melancholic",
+      "Calm",
+      "Nostalgic"
+    ],
+    "energy": 3,
+    "link": "https://open.spotify.com/track/7H0ya83CMmgFcOhw0UB6ow",
+    "artwork": "art/1.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Sunflower",
+    "artist": "Post Malone, Swae Lee",
+    "genre": "Pop",
+    "language": "English",
+    "moods": [
+      "Happy",
+      "Calm"
+    ],
+    "energy": 8,
+    "link": "https://www.youtube.com/watch?v=ApXoWvfEYVU",
+    "artwork": "art/2.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Watermelon Sugar",
+    "artist": "Harry Styles",
+    "genre": "Pop",
+    "language": "English",
+    "moods": [
+      "Happy",
+      "Energetic"
+    ],
+    "energy": 8,
+    "link": "https://www.youtube.com/watch?v=E07s5ZYygMg",
+    "artwork": "art/3.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Ilahi",
+    "artist": "Arijit Singh",
+    "genre": "Bollywood",
+    "language": "Hindi",
+    "moods": [
+      "Happy",
+      "Nostalgic"
+    ],
+    "energy": 8,
+    "link": "https://www.youtube.com/watch?v=fdubeMFwuGs",
+    "artwork": "art/4.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Dynamite",
+    "artist": "BTS",
+    "genre": "Pop",
+    "language": "English",
+    "moods": [
+      "Happy",
+      "Energetic"
+    ],
+    "energy": 8,
+    "link": "https://www.youtube.com/watch?v=gdZLi9oWNZg",
+    "artwork": "art/5.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Sunday Best",
+    "artist": "Surfaces",
+    "genre": "R&B",
+    "language": "English",
+    "moods": [
+      "Happy",
+      "Calm"
+    ],
+    "energy": 8,
+    "link": "https://www.youtube.com/watch?v=_83KqwEEGw4",
+    "artwork": "art/6.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Vivir Mi Vida",
+    "artist": "Marc Anthony",
+    "genre": "Pop",
+    "language": "Spanish",
+    "moods": [
+      "Happy",
+      "Energetic"
+    ],
+    "energy": 8,
+    "link": "https://www.youtube.com/watch?v=YXnjy5YlDwk",
+    "artwork": "art/7.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Good Days",
+    "artist": "SZA",
+    "genre": "R&B",
+    "language": "English",
+    "moods": [
+      "Calm",
+      "Happy"
+    ],
+    "energy": 5,
+    "link": "https://www.youtube.com/watch?v=2p3zZoraK9g",
+    "artwork": "art/8.jpg"
+  },
+  {
+    "id": 9,
+    "title": "Here Comes the Sun",
+    "artist": "The Beatles",
+    "genre": "Rock",
+    "language": "English",
+    "moods": [
+      "Happy",
+      "Calm",
+      "Nostalgic"
+    ],
+    "energy": 6,
+    "link": "https://www.youtube.com/watch?v=KQetemT1sWc",
+    "artwork": "art/9.jpg"
+  },
+  {
+    "id": 10,
+    "title": "Blue Hour",
+    "artist": "TOMORROW X TOGETHER",
+    "genre": "Pop",
+    "language": "Korean",
+    "moods": [
+      "Happy",
+      "Nostalgic"
+    ],
+    "energy": 7,
+    "link": "https://www.youtube.com/watch?v=Vd9QkWsd5p4",
+    "artwork": "art/10.jpg"
+  },
+  {
+    "id": 11,
+    "title": "Walking on a Dream",
+    "artist": "Empire of the Sun",
+    "genre": "Indie",
+    "language": "English",
+    "moods": [
+      "Happy",
+      "Nostalgic"
+    ],
+    "energy": 7,
+    "link": "https://www.youtube.com/watch?v=eimgRedLkkU",
+    "artwork": "art/11.jpg"
+  },
+  {
+    "id": 12,
+    "title": "Happy",
+    "artist": "Pharrell Williams",
+    "genre": "Pop",
+    "language": "English",
+    "moods": [
+      "Happy",
+      "Energetic"
+    ],
+    "energy": 9,
+    "link": "https://www.youtube.com/watch?v=ZbZSe6N_BXs",
+    "artwork": "art/12.jpg"
+  },
+  {
+    "id": 13,
+    "title": "Dance the Night",
+    "artist": "Dua Lipa",
+    "genre": "Pop",
+    "language": "English",
+    "moods": [
+      "Happy",
+      "Energetic"
+    ],
+    "energy": 9,
+    "link": "https://www.youtube.com/watch?v=OiC1rgCPmUQ",
+    "artwork": "art/13.jpg"
+  },
+  {
+    "id": 14,
+    "title": "Treasure",
+    "artist": "Bruno Mars",
+    "genre": "R&B",
+    "language": "English",
+    "moods": [
+      "Happy",
+      "Romantic"
+    ],
+    "energy": 7,
+    "link": "https://www.youtube.com/watch?v=nPvuNsRccVw",
+    "artwork": "art/14.jpg"
+  },
+  {
+    "id": 15,
+    "title": "A Sky Full of Stars",
+    "artist": "Coldplay",
+    "genre": "Rock",
+    "language": "English",
+    "moods": [
+      "Happy",
+      "Romantic",
+      "Energetic"
+    ],
+    "energy": 9,
+    "link": "https://www.youtube.com/watch?v=VPRjCeoBqrI",
+    "artwork": "art/15.jpg"
+  },
+  {
+    "id": 16,
+    "title": "Someone Like You",
+    "artist": "Adele",
+    "genre": "Pop",
+    "language": "English",
+    "moods": [
+      "Sad",
+      "Melancholic"
+    ],
+    "energy": 3,
+    "link": "https://www.youtube.com/watch?v=hLQl3WQQoQ0",
+    "artwork": "art/16.jpg"
+  },
+  {
+    "id": 17,
+    "title": "Let Her Go",
+    "artist": "Passenger",
+    "genre": "Indie",
+    "language": "English",
+    "moods": [
+      "Sad",
+      "Nostalgic"
+    ],
+    "energy": 3,
+    "link": "https://www.youtube.com/watch?v=RBumgq5yVrA",
+    "artwork": "art/17.jpg"
+  },
+  {
+    "id": 18,
+    "title": "The Night We Met",
+    "artist": "Lord Huron",
+    "genre": "Indie",
+    "language": "English",
+    "moods": [
+      "Sad",
+      "Nostalgic",
+      "Melancholic"
+    ],
+    "energy": 2,
+    "link": "https://www.youtube.com/watch?v=KtlgYxa6BMU",
+    "artwork": "art/18.jpg"
+  },
+  {
+    "id": 19,
+    "title": "Fix You",
+    "artist": "Coldplay",
+    "genre": "Rock",
+    "language": "English",
+    "moods": [
+      "Sad",
+      "Melancholic"
+    ],
+    "energy": 4,
+    "link": "https://www.youtube.com/watch?v=k4V3Mo61fJM",
+    "artwork": "art/19.jpg"
+  },
+  {
+    "id": 20,
+    "title": "Agar Tum Saath Ho",
+    "artist": "Alka Yagnik, Arijit Singh",
+    "genre": "Bollywood",
+    "language": "Hindi",
+    "moods": [
+      "Sad",
+      "Melancholic"
+    ],
+    "energy": 3,
+    "link": "https://www.youtube.com/watch?v=sK7riqg2mr4",
+    "artwork": "art/20.jpg"
+  },
+  {
+    "id": 21,
+    "title": "Spring Day",
+    "artist": "BTS",
+    "genre": "Pop",
+    "language": "Korean",
+    "moods": [
+      "Sad",
+      "Nostalgic",
+      "Melancholic"
+    ],
+    "energy": 4,
+    "link": "https://www.youtube.com/watch?v=xEeFrLSkMm8",
+    "artwork": "art/21.jpg"
+  },
+  {
+    "id": 22,
+    "title": "Someone You Loved",
+    "artist": "Lewis Capaldi",
+    "genre": "Pop",
+    "language": "English",
+    "moods": [
+      "Sad",
+      "Melancholic"
+    ],
+    "energy": 4,
+    "link": "https://www.youtube.com/watch?v=zABLecsR5UE",
+    "artwork": "art/22.jpg"
+  },
+  {
+    "id": 23,
+    "title": "Corre",
+    "artist": "Jesse & Joy",
+    "genre": "Pop",
+    "language": "Spanish",
+    "moods": [
+      "Sad",
+      "Melancholic"
+    ],
+    "energy": 4,
+    "link": "https://www.youtube.com/watch?v=P2hM9CLAMu4",
+    "artwork": "art/23.jpg"
+  },
+  {
+    "id": 24,
+    "title": "All of Me",
+    "artist": "John Legend",
+    "genre": "R&B",
+    "language": "English",
+    "moods": [
+      "Romantic",
+      "Calm"
+    ],
+    "energy": 4,
+    "link": "https://www.youtube.com/watch?v=450p7goxZqg",
+    "artwork": "art/24.jpg"
+  },
+  {
+    "id": 25,
+    "title": "Perfect",
+    "artist": "Ed Sheeran",
+    "genre": "Pop",
+    "language": "English",
+    "moods": [
+      "Romantic",
+      "Calm"
+    ],
+    "energy": 5,
+    "link": "https://www.youtube.com/watch?v=2Vv-BfVoq4g",
+    "artwork": "art/25.jpg"
+  },
+  {
+    "id": 26,
+    "title": "Kesariya",
+    "artist": "Arijit Singh",
+    "genre": "Bollywood",
+    "language": "Hindi",
+    "moods": [
+      "Romantic",
+      "Happy"
+    ],
+    "energy": 5,
+    "link": "https://www.youtube.com/watch?v=BddP6PYo2gs",
+    "artwork": "art/26.jpg"
+  },
+  {
+    "id": 27,
+    "title": "Tum Hi Ho",
+    "artist": "Arijit Singh",
+    "genre": "Bollywood",
+    "language": "Hindi",
+    "moods": [
+      "Romantic",
+      "Sad"
+    ],
+    "energy": 4,
+    "link": "https://www.youtube.com/watch?v=Umqb9KENgmk",
+    "artwork": "art/27.jpg"
+  },
+  {
+    "id": 28,
+    "title": "Love Scenario",
+    "artist": "iKON",
+    "genre": "Pop",
+    "language": "Korean",
+    "moods": [
+      "Romantic",
+      "Nostalgic"
+    ],
+    "energy": 6,
+    "link": "https://www.youtube.com/watch?v=vecSVX1QYbQ",
+    "artwork": "art/28.jpg"
+  },
+  {
+    "id": 29,
+    "title": "Eres",
+    "artist": "Café Tacvba",
+    "genre": "Rock",
+    "language": "Spanish",
+    "moods": [
+      "Romantic",
+      "Calm"
+    ],
+    "energy": 5,
+    "link": "https://www.youtube.com/watch?v=98Akpf1ph2o",
+    "artwork": "art/29.jpg"
+  },
+  {
+    "id": 30,
+    "title": "Lover",
+    "artist": "Taylor Swift",
+    "genre": "Pop",
+    "language": "English",
+    "moods": [
+      "Romantic",
+      "Nostalgic"
+    ],
+    "energy": 5,
+    "link": "https://www.youtube.com/watch?v=-BjZmE2gtdo",
+    "artwork": "art/30.jpg"
+  },
+  {
+    "id": 31,
+    "title": "Until I Found You",
+    "artist": "Stephen Sanchez",
+    "genre": "Indie",
+    "language": "English",
+    "moods": [
+      "Romantic",
+      "Nostalgic"
+    ],
+    "energy": 5,
+    "link": "https://www.youtube.com/watch?v=GxldQ9eX2wo",
+    "artwork": "art/31.jpg"
+  },
+  {
+    "id": 32,
+    "title": "Can't Help Falling in Love",
+    "artist": "Elvis Presley",
+    "genre": "Pop",
+    "language": "English",
+    "moods": [
+      "Romantic",
+      "Calm",
+      "Nostalgic"
+    ],
+    "energy": 3,
+    "link": "https://www.youtube.com/watch?v=vGJTaP6anOU",
+    "artwork": "art/32.jpg"
+  },
+  {
+    "id": 33,
+    "title": "Believer",
+    "artist": "Imagine Dragons",
+    "genre": "Rock",
+    "language": "English",
+    "moods": [
+      "Energetic",
+      "Angry"
+    ],
+    "energy": 9,
+    "link": "https://www.youtube.com/watch?v=7wtfhZwyrcc",
+    "artwork": "art/33.jpg"
+  },
+  {
+    "id": 34,
+    "title": "Numb",
+    "artist": "Linkin Park",
+    "genre": "Rock",
+    "language": "English",
+    "moods": [
+      "Angry",
+      "Sad"
+    ],
+    "energy": 8,
+    "link": "https://www.youtube.com/watch?v=kXYiU_JCYtU",
+    "artwork": "art/34.jpg"
+  },
+  {
+    "id": 35,
+    "title": "In the End",
+    "artist": "Linkin Park",
+    "genre": "Rock",
+    "language": "English",
+    "moods": [
+      "Angry",
+      "Nostalgic"
+    ],
+    "energy": 8,
+    "link": "https://www.youtube.com/watch?v=eVTXPUF4Oz4",
+    "artwork": "art/35.jpg"
+  },
+  {
+    "id": 36,
+    "title": "Thunderstruck",
+    "artist": "AC/DC",
+    "genre": "Rock",
+    "language": "English",
+    "moods": [
+      "Energetic",
+      "Angry"
+    ],
+    "energy": 10,
+    "link": "https://www.youtube.com/watch?v=v2AC41dglnM",
+    "artwork": "art/36.jpg"
+  },
+  {
+    "id": 37,
+    "title": "Misery Business",
+    "artist": "Paramore",
+    "genre": "Rock",
+    "language": "English",
+    "moods": [
+      "Angry",
+      "Energetic"
+    ],
+    "energy": 9,
+    "link": "https://www.youtube.com/watch?v=aCyGvGEtOwc",
+    "artwork": "art/37.jpg"
+  },
+  {
+    "id": 38,
+    "title": "Stronger",
+    "artist": "Kelly Clarkson",
+    "genre": "Pop",
+    "language": "English",
+    "moods": [
+      "Angry",
+      "Energetic"
+    ],
+    "energy": 9,
+    "link": "https://www.youtube.com/watch?v=Xn676-fLq7I",
+    "artwork": "art/38.jpg"
+  },
+  {
+    "id": 39,
+    "title": "good 4 u",
+    "artist": "Olivia Rodrigo",
+    "genre": "Rock",
+    "language": "English",
+    "moods": [
+      "Angry",
+      "Energetic"
+    ],
+    "energy": 9,
+    "link": "https://www.youtube.com/watch?v=gNi_6U5Pm_o",
+    "artwork": "art/39.jpg"
+  },
+  {
+    "id": 40,
+    "title": "Kill This Love",
+    "artist": "BLACKPINK",
+    "genre": "Pop",
+    "language": "Korean",
+    "moods": [
+      "Angry",
+      "Energetic"
+    ],
+    "energy": 9,
+    "link": "https://www.youtube.com/watch?v=2S24-y0Ij3Y",
+    "artwork": "art/40.jpg"
+  },
+  {
+    "id": 41,
+    "title": "Zinda",
+    "artist": "Siddharth Mahadevan",
+    "genre": "Bollywood",
+    "language": "Hindi",
+    "moods": [
+      "Energetic",
+      "Angry"
+    ],
+    "energy": 10,
+    "link": "https://www.youtube.com/watch?v=Ax0G_P2dSBw",
+    "artwork": "art/41.jpg"
+  },
+  {
+    "id": 42,
+    "title": "Malamente",
+    "artist": "ROSALÍA",
+    "genre": "Pop",
+    "language": "Spanish",
+    "moods": [
+      "Angry",
+      "Energetic"
+    ],
+    "energy": 8,
+    "link": "https://www.youtube.com/watch?v=Rht7rBHuXW8",
+    "artwork": "art/42.jpg"
+  },
+  {
+    "id": 43,
+    "title": "Badtameez Dil",
+    "artist": "Benny Dayal",
+    "genre": "Bollywood",
+    "language": "Hindi",
+    "moods": [
+      "Energetic",
+      "Happy"
+    ],
+    "energy": 10,
+    "link": "https://www.youtube.com/watch?v=II2EO3Nw4m0",
+    "artwork": "art/43.jpg"
+  },
+  {
+    "id": 44,
+    "title": "Waka Waka (Esto es África)",
+    "artist": "Shakira",
+    "genre": "Pop",
+    "language": "Spanish",
+    "moods": [
+      "Energetic",
+      "Happy"
+    ],
+    "energy": 9,
+    "link": "https://www.youtube.com/watch?v=dzsuE5ugxf4",
+    "artwork": "art/44.jpg"
+  },
+  {
+    "id": 45,
+    "title": "Take Five",
+    "artist": "Dave Brubeck",
+    "genre": "Jazz",
+    "language": "Instrumental",
+    "moods": [
+      "Calm",
+      "Happy"
+    ],
+    "energy": 5,
+    "link": "https://www.youtube.com/watch?v=vmDDOFXSgAs",
+    "artwork": "art/45.jpg"
+  },
+  {
+    "id": 46,
+    "title": "So What",
+    "artist": "Miles Davis",
+    "genre": "Jazz",
+    "language": "Instrumental",
+    "moods": [
+      "Calm",
+      "Nostalgic"
+    ],
+    "energy": 4,
+    "link": "https://www.youtube.com/watch?v=ylXk1LBvIqU",
+    "artwork": "art/46.jpg"
+  },
+  {
+    "id": 47,
+    "title": "Blue in Green",
+    "artist": "Miles Davis",
+    "genre": "Jazz",
+    "language": "Instrumental",
+    "moods": [
+      "Calm",
+      "Melancholic"
+    ],
+    "energy": 2,
+    "link": "https://www.youtube.com/watch?v=TLDflhhdPCg",
+    "artwork": "art/47.jpg"
+  },
+  {
+    "id": 48,
+    "title": "What a Wonderful World",
+    "artist": "Louis Armstrong",
+    "genre": "Jazz",
+    "language": "English",
+    "moods": [
+      "Calm",
+      "Happy",
+      "Nostalgic"
+    ],
+    "energy": 3,
+    "link": "https://www.youtube.com/watch?v=rBrd_3VMC3c",
+    "artwork": "art/48.jpg"
+  },
+  {
+    "id": 49,
+    "title": "Don't Know Why",
+    "artist": "Norah Jones",
+    "genre": "Jazz",
+    "language": "English",
+    "moods": [
+      "Calm",
+      "Melancholic"
+    ],
+    "energy": 3,
+    "link": "https://www.youtube.com/watch?v=tO4dxvguQDk",
+    "artwork": "art/49.jpg"
+  },
+  {
+    "id": 50,
+    "title": "Fly Me to the Moon",
+    "artist": "Frank Sinatra",
+    "genre": "Jazz",
+    "language": "English",
+    "moods": [
+      "Happy",
+      "Romantic",
+      "Nostalgic"
+    ],
+    "energy": 6,
+    "link": "https://www.youtube.com/watch?v=ZEcqHA7dbwM",
+    "artwork": "art/50.jpg"
+  },
+  {
+    "id": 51,
+    "title": "Clair de Lune",
+    "artist": "Claude Debussy",
+    "genre": "Classical",
+    "language": "Instrumental",
+    "moods": [
+      "Calm",
+      "Romantic",
+      "Melancholic"
+    ],
+    "energy": 2,
+    "link": "https://www.youtube.com/watch?v=CvFH_6DNRCY",
+    "artwork": "art/51.jpg"
+  },
+  {
+    "id": 52,
+    "title": "Nuvole Bianche",
+    "artist": "Ludovico Einaudi",
+    "genre": "Classical",
+    "language": "Instrumental",
+    "moods": [
+      "Calm",
+      "Sad",
+      "Melancholic"
+    ],
+    "energy": 3,
+    "link": "https://www.youtube.com/watch?v=4VR-6AS0-l4",
+    "artwork": "art/52.jpg"
+  },
+  {
+    "id": 53,
+    "title": "Experience",
+    "artist": "Ludovico Einaudi",
+    "genre": "Classical",
+    "language": "Instrumental",
+    "moods": [
+      "Nostalgic",
+      "Melancholic"
+    ],
+    "energy": 5,
+    "link": "https://www.youtube.com/watch?v=hN_q-_nGv4U",
+    "artwork": "art/53.jpg"
+  },
+  {
+    "id": 54,
+    "title": "The Four Seasons: Summer, Presto",
+    "artist": "Antonio Vivaldi",
+    "genre": "Classical",
+    "language": "Instrumental",
+    "moods": [
+      "Angry",
+      "Energetic"
+    ],
+    "energy": 10,
+    "link": "https://www.youtube.com/watch?v=nJTfG1MmMwQ",
+    "artwork": "art/54.jpg"
+  },
+  {
+    "id": 55,
+    "title": "Gymnopédie No. 1",
+    "artist": "Erik Satie",
+    "genre": "Classical",
+    "language": "Instrumental",
+    "moods": [
+      "Calm",
+      "Melancholic"
+    ],
+    "energy": 2,
+    "link": "https://www.youtube.com/watch?v=S-Xm7s9eGxU",
+    "artwork": "art/55.jpg"
+  },
+  {
+    "id": 56,
+    "title": "Chill Day",
+    "artist": "LAKEY INSPIRED",
+    "genre": "Lo-fi",
+    "language": "Instrumental",
+    "moods": [
+      "Calm",
+      "Happy"
+    ],
+    "energy": 4,
+    "link": "https://www.youtube.com/watch?v=3HjG1Y4QpVA",
+    "artwork": "art/56.jpg"
+  },
+  {
+    "id": 57,
+    "title": "Better Days",
+    "artist": "LAKEY INSPIRED",
+    "genre": "Lo-fi",
+    "language": "Instrumental",
+    "moods": [
+      "Calm",
+      "Nostalgic"
+    ],
+    "energy": 3,
+    "link": "https://www.youtube.com/watch?v=RXLzvo6kvVQ",
+    "artwork": "art/57.jpg"
+  },
+  {
+    "id": 58,
+    "title": "Through the Night",
+    "artist": "IU",
+    "genre": "Indie",
+    "language": "Korean",
+    "moods": [
+      "Calm",
+      "Romantic"
+    ],
+    "energy": 2,
+    "link": "https://www.youtube.com/watch?v=BzYnNdJhZQw",
+    "artwork": "art/58.jpg"
+  },
+  {
+    "id": 59,
+    "title": "Breathe",
+    "artist": "Lee Hi",
+    "genre": "R&B",
+    "language": "Korean",
+    "moods": [
+      "Sad",
+      "Calm",
+      "Melancholic"
+    ],
+    "energy": 3,
+    "link": "https://www.youtube.com/watch?v=5iSlfF8TQ9k",
+    "artwork": "art/59.jpg"
+  },
+  {
+    "id": 60,
+    "title": "Yellow",
+    "artist": "Coldplay",
+    "genre": "Rock",
+    "language": "English",
+    "moods": [
+      "Romantic",
+      "Nostalgic"
+    ],
+    "energy": 5,
+    "link": "https://www.youtube.com/watch?v=yKNxeF4KMsY",
+    "artwork": "art/60.jpg"
+  },
+  {
+    "id": 61,
+    "title": "Ocean Eyes",
+    "artist": "Billie Eilish",
+    "genre": "Pop",
+    "language": "English",
+    "moods": [
+      "Melancholic",
+      "Calm"
+    ],
+    "energy": 3,
+    "link": "https://www.youtube.com/watch?v=viimfQi_pUw",
+    "artwork": "art/61.jpg"
+  },
+  {
+    "id": 62,
+    "title": "Husn",
+    "artist": "Anuv Jain",
+    "genre": "Indie",
+    "language": "Hindi",
+    "moods": [
+      "Melancholic",
+      "Sad"
+    ],
+    "energy": 3,
+    "link": "https://www.youtube.com/watch?v=gJLVTKhTnog",
+    "artwork": "art/62.jpg"
+  },
+  {
+    "id": 63,
+    "title": "Baarishein",
+    "artist": "Anuv Jain",
+    "genre": "Indie",
+    "language": "Hindi",
+    "moods": [
+      "Romantic",
+      "Calm"
+    ],
+    "energy": 3,
+    "link": "https://www.youtube.com/watch?v=PJWemSzExXs",
+    "artwork": "art/63.jpg"
+  },
+  {
+    "id": 64,
+    "title": "Safarnama",
+    "artist": "Lucky Ali",
+    "genre": "Bollywood",
+    "language": "Hindi",
+    "moods": [
+      "Nostalgic",
+      "Calm"
+    ],
+    "energy": 4,
+    "link": "https://www.youtube.com/watch?v=7mTDBsdfw88",
+    "artwork": "art/64.jpg"
+  },
+  {
+    "id": 65,
+    "title": "Disfruto",
+    "artist": "Carla Morrison",
+    "genre": "Indie",
+    "language": "Spanish",
+    "moods": [
+      "Calm",
+      "Romantic",
+      "Melancholic"
+    ],
+    "energy": 3,
+    "link": "https://www.youtube.com/watch?v=_ruEj-XK1lA",
+    "artwork": "art/65.jpg"
+  },
+  {
+    "id": 66,
+    "title": "Hasta la Raíz",
+    "artist": "Natalia Lafourcade",
+    "genre": "Indie",
+    "language": "Spanish",
+    "moods": [
+      "Nostalgic",
+      "Melancholic"
+    ],
+    "energy": 5,
+    "link": "https://www.youtube.com/watch?v=IKmPci5VXz0",
+    "artwork": "art/66.jpg"
+  },
+  {
+    "id": 67,
+    "title": "Todo de Ti",
+    "artist": "Rauw Alejandro",
+    "genre": "Pop",
+    "language": "Spanish",
+    "moods": [
+      "Happy",
+      "Energetic"
+    ],
+    "energy": 7,
+    "link": "https://www.youtube.com/watch?v=CFPLIaMpGrY",
+    "artwork": "art/67.jpg"
+  },
+  {
+    "id": 68,
+    "title": "Eight",
+    "artist": "IU, SUGA",
+    "genre": "Pop",
+    "language": "Korean",
+    "moods": [
+      "Happy",
+      "Nostalgic"
+    ],
+    "energy": 7,
+    "link": "https://www.youtube.com/watch?v=TgOu00Mf3kI",
+    "artwork": "art/68.jpg"
+  },
+  {
+    "id": 69,
+    "title": "Ribs",
+    "artist": "Lorde",
+    "genre": "Pop",
+    "language": "English",
+    "moods": [
+      "Melancholic",
+      "Nostalgic"
+    ],
+    "energy": 5,
+    "link": "https://www.youtube.com/watch?v=B25PAgrFQ-k",
+    "artwork": "art/69.jpg"
+  },
+  {
+    "id": 70,
+    "title": "affection",
+    "artist": "Jinsang",
+    "genre": "Lo-fi",
+    "language": "Instrumental",
+    "moods": [
+      "Calm",
+      "Romantic"
+    ],
+    "energy": 3,
+    "link": "https://www.youtube.com/watch?v=2xxH0XE1yzI",
+    "artwork": "art/70.jpg"
+  },
+  {
+    "id": 71,
+    "title": "Snowman",
+    "artist": "WYS",
+    "genre": "Lo-fi",
+    "language": "Instrumental",
+    "moods": [
+      "Calm",
+      "Nostalgic",
+      "Melancholic"
+    ],
+    "energy": 3,
+    "link": "https://www.youtube.com/watch?v=1P5BSm_oFJg",
+    "artwork": "art/71.jpg"
+  }
+]
